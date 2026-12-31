@@ -2,4 +2,5 @@ ev[CAPSLOCK][CAPSLOCK]aluate_the_techniv[BACKSPACE]cal,operational,economic_[BAC
 commit_prompt_7select_a[BACKSPACE]suitable_programming_languages,development_w[BACKSPACE]environments,databases,and_sofe[BACKSPACE]tware_tools_for_[CAPSLOCK]C[CAPSLOCK]yberly.use[BACKSPACE][BACKSPACE][BACKSPACE][CAPSLOCK]U[CAPSLOCK]se_[LSHIFT]Python,[LSHIFT]C,c[BACKSPACE][LSHIFT]C++,or_other_suitable_technologies_without_[CAPSLOCK]HTML,CSS,[CAPSLOCK]or[CAPSLOCK]J[BACKSPACE]_JA[BACKSPACE][CAPSLOCK]ava[LSHIFT]Script
 commit_prompt_8
 [BACKSPACE]definr[BACKSPACE]e_the_overall_system_architecture_and_explain_how_different_[CAPSLOCK]CYBERLY[CAPSLOCK][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]yberly_components_communicate.[CAPSLOCK]I[CAPSLOCK]dentify_the_application_layers_,database_connections_,authentication_services,_and_learning_modulescommit_prompt_9plan_the_database_strucy[BACKSPACE]ture_required_to_store_user_accounts,educational_content_,qi[BACKSPACE]uiz_questions,scores,and_learning_progress_.[CAPSLOCK]D[CAPSLOCK]efine_suitable_tables,relationships,and_data_management_reqy[BACKSPACE]uirements
-commit_prompt_10
+commit_prompt_10define_[CAPSLOCK][CAPSLOCK]a_secure_registration_and_login_system_for_cyberly_.[LSHIFT]Include_account_validation_,password_hashing,authentication_,session_management_,and_user_access_permissions.
+commit_prompt_11
